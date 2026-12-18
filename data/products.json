@@ -2,7 +2,7 @@
   {
     "id": "pommes",
     "name": "Pommes",
-    "aliases": ["pommes frites", "french fries", "fries", "fritten"],
+    "aliases": ["pommes frites", "french fries", "fries", "fritten", "frites", "pomfrit", "pommfritz"],
     "category": "food",
     "prompt_subject": "a portion of french fries in a paper peel"
   },
@@ -23,21 +23,21 @@
   {
     "id": "wasser",
     "name": "Wasser",
-    "aliases": ["water", "mineralwasser", "sprudel"],
+    "aliases": ["water", "mineralwasser", "sprudel", "mineral", "mineral mit", "soda", "sprudelwasser", "stilles wasser", "leitungswasser", "hahnenwasser", "mineral ohne"],
     "category": "drink",
     "prompt_subject": "a glass bottle of mineral water with a glass"
   },
   {
     "id": "apfelschorle",
     "name": "Apfelschorle",
-    "aliases": ["apple spritzer", "apfelsaft gespritzt"],
+    "aliases": ["apple spritzer", "apfelsaft gespritzt", "apfelsaft g'spritzt", "apfelsaft gspritzt", "süssmost gespritzt", "apfelsaftschorle", "apfelsaft soda"],
     "category": "drink",
     "prompt_subject": "a glass of apple spritzer (Apfelschorle)"
   },
   {
     "id": "grillwurst",
     "name": "Grillwurst",
-    "aliases": ["bratwurst", "grilled sausage", "rostbratwurst"],
+    "aliases": ["bratwurst", "grilled sausage", "rostbratwurst", "bratwurscht", "bratwürstel", "grillwürstel", "thüringer", "grillwurscht"],
     "category": "food",
     "prompt_subject": "a grilled bratwurst sausage"
   },
@@ -72,14 +72,14 @@
   {
     "id": "crepes-puderzucker",
     "name": "Crêpes mit Puderzucker",
-    "aliases": ["crepe puderzucker", "crepe sugar", "crepes zucker"],
+    "aliases": ["crepe puderzucker", "crepe sugar", "crepes zucker", "palatschinke", "palatschinken", "crêpe zucker"],
     "category": "food",
     "prompt_subject": "a folded crêpe dusted with powdered sugar"
   },
   {
     "id": "crepes-nutella",
     "name": "Crêpes mit Nutella",
-    "aliases": ["crepe nutella", "crepe chocolate", "schoko crepe"],
+    "aliases": ["crepe nutella", "crepe chocolate", "schoko crepe", "palatschinke schoko", "schoko palatschinke", "crêpe nutella"],
     "category": "food",
     "prompt_subject": "a folded crêpe filled with chocolate hazelnut spread, with some spread oozing out"
   },
@@ -100,14 +100,14 @@
   {
     "id": "limo-orange",
     "name": "Limo Orange",
-    "aliases": ["orangenlimo", "orange lemonade", "orangenlimonade"],
+    "aliases": ["orangenlimo", "orange lemonade", "orangenlimonade", "orangenkracherl"],
     "category": "drink",
     "prompt_subject": "a glass of orange lemonade"
   },
   {
     "id": "limo-zitrone",
     "name": "Limo Zitrone",
-    "aliases": ["zitronenlimo", "lemon lemonade", "zitronenlimonade"],
+    "aliases": ["zitronenlimo", "lemon lemonade", "zitronenlimonade", "kracherl", "zitronenkracherl", "citro"],
     "category": "drink",
     "prompt_subject": "a glass of clear lemon lemonade with a lemon slice"
   },
@@ -136,49 +136,49 @@
   {
     "id": "almdudler",
     "name": "Almdudler",
-    "aliases": ["herbal lemonade", "kräuterlimonade", "alpine herb soda"],
+    "aliases": ["herbal lemonade", "kräuterlimonade", "alpine herb soda", "kräuterkracherl"],
     "category": "drink",
     "prompt_subject": "a glass of golden herbal lemonade (Almdudler)"
   },
   {
     "id": "pils",
     "name": "Pils",
-    "aliases": ["bier", "beer", "pilsner", "helles"],
+    "aliases": ["bier", "beer", "pilsner", "helles", "fassbier", "bier vom fass", "märzen", "stange", "krügerl", "seidel", "helles bier"],
     "category": "drink",
     "prompt_subject": "a glass of pilsner beer with a white foam head"
   },
   {
     "id": "radler",
     "name": "Radler",
-    "aliases": ["shandy", "alster", "beer lemonade"],
+    "aliases": ["shandy", "alster", "beer lemonade", "panaché", "panache", "alsterwasser", "radlermass"],
     "category": "drink",
     "prompt_subject": "a glass of radler shandy, beer mixed with lemonade, with a light foam head"
   },
   {
     "id": "weisswein",
     "name": "Weißwein",
-    "aliases": ["white wine", "gutedel", "weisswein", "wein weiss"],
+    "aliases": ["white wine", "gutedel", "weisswein", "wein weiss", "achtel weiß", "viertel weiß", "grüner veltliner", "veltliner", "chasselas", "fendant"],
     "category": "drink",
     "prompt_subject": "a glass of white wine"
   },
   {
     "id": "rotwein",
     "name": "Rotwein",
-    "aliases": ["red wine", "wein rot", "rotwein"],
+    "aliases": ["red wine", "wein rot", "rotwein", "achtel rot", "viertel rot", "zweigelt", "blauburgunder", "pinot noir"],
     "category": "drink",
     "prompt_subject": "a glass of red wine"
   },
   {
     "id": "weinschorle-weiss",
     "name": "Weinschorle weiß",
-    "aliases": ["white wine spritzer", "weisse weinschorle", "gespritzter weiss"],
+    "aliases": ["white wine spritzer", "weisse weinschorle", "gespritzter weiss", "weißer spritzer", "weisser spritzer", "g'spritzter weiß", "gspritzter weiss"],
     "category": "drink",
     "prompt_subject": "a glass of white wine spritzer with a splash of sparkling water"
   },
   {
     "id": "weinschorle-rot",
     "name": "Weinschorle rot",
-    "aliases": ["red wine spritzer", "rote weinschorle", "gespritzter rot"],
+    "aliases": ["red wine spritzer", "rote weinschorle", "gespritzter rot", "roter spritzer", "g'spritzter rot", "gspritzter rot"],
     "category": "drink",
     "prompt_subject": "a glass of red wine spritzer with a splash of sparkling water"
   },
@@ -192,7 +192,7 @@
   {
     "id": "currywurst-brot",
     "name": "Currywurst mit Brot",
-    "aliases": ["currywurst brot", "curry sausage with bread", "currywurst brötchen"],
+    "aliases": ["currywurst brot", "curry sausage with bread", "currywurst brötchen", "currywurst semmel", "currywurst weckle"],
     "category": "food",
     "prompt_subject": "a sliced currywurst with curry sauce and curry powder, served with a bread roll"
   },
@@ -206,7 +206,7 @@
   {
     "id": "grillwurst-brot",
     "name": "Grillwurst mit Brot",
-    "aliases": ["grillwurst brot", "bratwurst with bread", "grillwurst brötchen"],
+    "aliases": ["grillwurst brot", "bratwurst with bread", "grillwurst brötchen", "bratwurst im weckle", "bratwurst semmel", "bratwurst mit bürli", "grillwurst weckerl", "bratwurst weckle", "bratwurst weckerl"],
     "category": "food",
     "prompt_subject": "a grilled bratwurst sausage served with a bread roll"
   },
@@ -220,7 +220,7 @@
   {
     "id": "steak-brot",
     "name": "Steak mit Brot",
-    "aliases": ["steak brot", "pork steak with bread", "steak brötchen"],
+    "aliases": ["steak brot", "pork steak with bread", "steak brötchen", "steak semmel", "steak weckle", "steak weckerl"],
     "category": "food",
     "prompt_subject": "a grilled pork steak topped with a slice of herb butter, served with a bread roll"
   },
@@ -234,7 +234,7 @@
   {
     "id": "wasser-flasche",
     "name": "Wasser (Flasche)",
-    "aliases": ["water bottle", "wasserflasche", "mineralwasser flasche"],
+    "aliases": ["water bottle", "wasserflasche", "mineralwasser flasche", "mineral flasche", "mineralflasche"],
     "category": "drink",
     "prompt_subject": "a closed glass bottle of mineral water"
   },
@@ -312,7 +312,7 @@
   {
     "id": "radler-flasche",
     "name": "Radler (Flasche)",
-    "aliases": ["shandy bottle", "radler flasche", "alster flasche"],
+    "aliases": ["shandy bottle", "radler flasche", "alster flasche", "panaché flasche", "panache flasche"],
     "category": "drink",
     "prompt_subject": "a closed glass bottle of radler shandy"
   },
@@ -326,8 +326,424 @@
   {
     "id": "weinschorle",
     "name": "Weinschorle",
-    "aliases": ["wine spritzer", "weinschorle rot weiss", "gespritzter"],
+    "aliases": ["wine spritzer", "weinschorle rot weiss", "gespritzter", "g'spritzter", "gspritzter", "spritzer", "sommerspritzer", "schorle"],
     "category": "drink",
     "prompt_subject": "a glass of red wine spritzer and a glass of white wine spritzer standing side by side"
+  },
+  {
+    "id": "aperol-spritz",
+    "name": "Aperol Spritz",
+    "aliases": ["aperol", "spritz", "aperol sprizz", "aperol spriz", "apérol spritz", "spritz veneziano", "orange spritz"],
+    "category": "drink",
+    "prompt_subject": "a large stemmed wine glass filled with bright orange Aperol Spritz, ice cubes and an orange slice",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "kuchen",
+    "name": "Kuchen",
+    "aliases": ["blechkuchen", "stück kuchen", "stueck kuchen", "streuselkuchen", "obstkuchen", "cake", "sheet cake", "piece of cake", "kuchenstück", "wähe", "waehe"],
+    "category": "food",
+    "prompt_subject": "a single rectangular piece of German sheet cake (Blechkuchen) with fruit and crumble topping on a small plate",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "torte",
+    "name": "Torte",
+    "aliases": ["sahnetorte", "stück torte", "stueck torte", "tortenstück", "cremetorte", "schwarzwälder", "schwarzwaelder kirschtorte", "layer cake", "cream cake", "gateau", "cake slice"],
+    "category": "food",
+    "prompt_subject": "a single triangular slice of layered cream cake with whipped cream rosettes and a cherry on top, on a small plate",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "kaffee",
+    "name": "Kaffee",
+    "aliases": ["coffee", "tasse kaffee", "filterkaffee", "café", "cafe", "kaffe", "haferl kaffee", "cup of coffee", "kafi", "kaffi", "schale gold", "melange", "verlängerter", "kaffee crème", "café crème", "cafe creme", "grosser brauner", "kleiner brauner"],
+    "category": "drink",
+    "prompt_subject": "a white porcelain cup of black coffee on a white saucer",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "tee",
+    "name": "Tee",
+    "aliases": ["tea", "tasse tee", "schwarztee", "früchtetee", "fruechtetee", "kräutertee", "kraeutertee", "pfefferminztee", "cup of tea", "teetasse", "tee mit zitrone", "heißer tee", "teeli"],
+    "category": "drink",
+    "prompt_subject": "a glass cup of hot tea with a tea bag string hanging over the rim, on a saucer",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "grillkaese",
+    "name": "Grillkäse",
+    "aliases": ["grillkaese", "halloumi", "hallumi", "grilled cheese", "grill cheese", "bbq cheese", "grillkäse halloumi"],
+    "category": "food",
+    "prompt_subject": "two thick slices of grilled halloumi cheese with dark grill marks",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "fischbroetchen",
+    "name": "Fischbrötchen",
+    "aliases": ["fischbroetchen", "fish sandwich", "fish roll", "matjesbrötchen", "matjes", "bismarckhering", "backfischbrötchen", "lachsbrötchen", "fischsemmel", "fischweckerl"],
+    "category": "food",
+    "prompt_subject": "a German fish sandwich: a crusty bread roll filled with pickled herring fillet, onion rings and lettuce",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "laugenstange",
+    "name": "Laugenstange",
+    "aliases": ["laugenstangerl", "pretzel stick", "lye roll", "laugengebäck", "laugengebaeck", "brezelstange", "salzstange", "laugenbrötli", "laugenweckerl", "silserli"],
+    "category": "food",
+    "prompt_subject": "a single straight elongated lye bread stick (German Laugenstange), long cylindrical roll with glossy dark brown crust and coarse white salt crystals, not a knotted pretzel",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "salatteller",
+    "name": "Salatteller",
+    "aliases": ["salat", "salad", "salad plate", "gemischter salat", "beilagensalat", "side salad", "bunter salat", "mixed salad", "paradeiser", "paradeissalat", "grüner salat", "salatschüssel"],
+    "category": "food",
+    "prompt_subject": "a round plate of mixed green salad with lettuce, tomato slices, cucumber and carrot",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "cocktail",
+    "name": "Cocktail",
+    "aliases": ["cocktails", "mojito", "caipirinha", "mixgetränk", "mixgetraenk", "mixed drink", "sex on the beach", "pina colada", "longdrink cocktail"],
+    "category": "drink",
+    "prompt_subject": "a colorful tropical cocktail in a tall curved hurricane glass with a straw, a lime slice and a cocktail umbrella",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "waffel",
+    "name": "Waffel",
+    "aliases": ["waffeln", "waffle", "waffles", "belgische waffel", "herzwaffel", "waffel mit puderzucker", "gaufre"],
+    "category": "food",
+    "prompt_subject": "a golden Belgian waffle dusted with powdered sugar, on a small plate",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "sekt",
+    "name": "Sekt",
+    "aliases": ["prosecco", "champagner", "champagne", "sparkling wine", "schaumwein", "crémant", "cremant", "glas sekt", "secco"],
+    "category": "drink",
+    "prompt_subject": "a tall champagne flute filled with pale golden sparkling wine with rising bubbles",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "hugo",
+    "name": "Hugo",
+    "aliases": ["hugo spritz", "holunder spritz", "elderflower spritz", "hugo cocktail", "hugo prosecco"],
+    "category": "drink",
+    "prompt_subject": "a large stemmed wine glass of Hugo spritz: pale sparkling drink with fresh mint leaves, a lime slice and ice cubes",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "weizenbier",
+    "name": "Weizenbier",
+    "aliases": ["weißbier", "weissbier", "hefeweizen", "hefeweißbier", "weizen", "wheat beer", "weißbier glas", "kristallweizen"],
+    "category": "drink",
+    "prompt_subject": "a tall curved wheat beer glass (Weizenglas) filled with cloudy golden hefeweizen and a thick white foam head",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "mass",
+    "name": "Maß",
+    "aliases": ["mass", "maß bier", "maßkrug", "masskrug", "mass bier", "liter bier", "stein", "beer stein", "oktoberfest bier", "1 liter bier"],
+    "category": "drink",
+    "prompt_subject": "a large one-liter glass beer mug (Maßkrug) with a dimpled glass body and big handle, filled with golden beer and a white foam head",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "longdrink",
+    "name": "Longdrink",
+    "aliases": ["long drink", "gin tonic", "gin and tonic", "cuba libre", "wodka lemon", "vodka lemon", "whisky cola", "highball", "rum cola", "wodka energy"],
+    "category": "drink",
+    "prompt_subject": "a tall straight highball glass with a clear fizzy longdrink, ice cubes, a lime wedge and a straw",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "schnaps",
+    "name": "Schnaps",
+    "aliases": ["kurzer", "shot", "shots", "pinnchen", "stamperl", "obstler", "korn", "klarer", "jägermeister", "likör", "schnapsglas", "schnapserl", "kirsch", "zwetschgen", "williams", "chrüter", "träsch", "marille", "vogelbeer"],
+    "category": "drink",
+    "prompt_subject": "a single small squat thick-bottomed shot glass, about the size of a thumb, filled almost to the brim with golden amber liquor, clearly visible liquid level",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "gluehwein",
+    "name": "Glühwein",
+    "aliases": ["gluehwein", "mulled wine", "glühwein mit schuss", "gluhwein", "heißer wein", "feuerzangenbowle", "glögg"],
+    "category": "drink",
+    "prompt_subject": "a ceramic Christmas market mug of hot red mulled wine with a cinnamon stick, an orange slice and a star anise, light steam",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "kinderpunsch",
+    "name": "Kinderpunsch",
+    "aliases": ["punsch", "kinder punsch", "children's punch", "alkoholfreier punsch", "heißer punsch", "fruit punch", "warmer punsch"],
+    "category": "drink",
+    "prompt_subject": "a ceramic mug of hot red fruit punch for children with an orange slice on the rim and light steam",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "kakao",
+    "name": "Kakao",
+    "aliases": ["heiße schokolade", "heisse schokolade", "hot chocolate", "trinkschokolade", "kakao mit sahne", "cocoa", "schoggi", "heisse schoggi", "chocolat chaud", "kakao mit schlag"],
+    "category": "drink",
+    "prompt_subject": "a mug of hot chocolate topped with whipped cream and chocolate sprinkles",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "brezel",
+    "name": "Brezel",
+    "aliases": ["breze", "brezn", "bretzel", "pretzel", "laugenbrezel", "butterbrezel", "salzbrezel", "brezeli", "brezen"],
+    "category": "food",
+    "prompt_subject": "a classic Bavarian lye pretzel with glossy brown crust and coarse white salt crystals",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "flammkuchen",
+    "name": "Flammkuchen",
+    "aliases": ["tarte flambée", "tarte flambee", "flammenkuchen", "flammekueche", "elsässer flammkuchen", "flatbread"],
+    "category": "food",
+    "prompt_subject": "a rectangular Alsatian tarte flambée on a wooden board, thin crust with crème fraîche, bacon bits and onion rings",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "pizza",
+    "name": "Pizza",
+    "aliases": ["pizzastück", "pizza slice", "stück pizza", "pizza margherita", "salamipizza", "pizza salami"],
+    "category": "food",
+    "prompt_subject": "a single triangular slice of pizza with melted cheese and salami slices",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "hot-dog",
+    "name": "Hot Dog",
+    "aliases": ["hotdog", "hot-dog", "würstchen im brötchen", "dänischer hot dog", "sausage in bun", "hotdog semmel"],
+    "category": "food",
+    "prompt_subject": "a hot dog: a sausage in a long soft bun with a line of mustard and ketchup on top",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "leberkaesweck",
+    "name": "Leberkäsweck",
+    "aliases": ["leberkäse", "leberkaese", "leberkäsbrötchen", "leberkäsesemmel", "leberkässemmel", "leberkaswecken", "fleischkäse", "fleischkäsebrötchen", "fleischkaese", "meatloaf sandwich", "leberkas", "leberkassemmel", "leberkäsweckerl"],
+    "category": "food",
+    "prompt_subject": "a crusty round bread roll filled with a thick slice of warm Bavarian Leberkäse meatloaf and a dab of mustard",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "haehnchen",
+    "name": "Halbes Hähnchen",
+    "aliases": ["hähnchen", "haehnchen", "halbes hendl", "hendl", "grillhähnchen", "brathähnchen", "göckele", "goeckele", "broiler", "roast chicken", "half chicken", "poulet", "güggeli", "gueggeli", "brathendl", "halbes poulet", "grillpoulet"],
+    "category": "food",
+    "prompt_subject": "a roasted golden-brown half chicken with crispy skin",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "steckerlfisch",
+    "name": "Steckerlfisch",
+    "aliases": ["steckerl fisch", "fisch am stecken", "grillfisch", "makrele", "grilled fish on a stick", "fish on a stick", "renke"],
+    "category": "food",
+    "prompt_subject": "a whole grilled mackerel fish skewered lengthwise on a wooden stick, with crispy browned skin, shown diagonally",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "kaesespaetzle",
+    "name": "Käsespätzle",
+    "aliases": ["kaesespaetzle", "kässpätzle", "kasspatzln", "käsespatzen", "allgäuer käsespätzle", "spätzle", "cheese spaetzle", "cheese noodles", "kasnocken", "kasspätzle"],
+    "category": "food",
+    "prompt_subject": "a bowl of German Käsespätzle: irregular short squiggly homemade egg noodles (spätzle, not macaroni) with stringy melted cheese and crispy fried onions on top",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "nachos",
+    "name": "Nachos mit Käse",
+    "aliases": ["nachos", "nachos käse", "nachos mit käsesoße", "tortilla chips", "nacho cheese", "nachos with cheese", "nacho"],
+    "category": "food",
+    "prompt_subject": "a paper tray of triangular tortilla chips (nachos) with melted yellow cheese sauce",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "eis",
+    "name": "Eis",
+    "aliases": ["eisbecher", "speiseeis", "eiscreme", "ice cream", "eiskugeln", "kugel eis", "ice cream cup", "gelato", "softeis", "glace", "glacé", "glacebecher", "gelati"],
+    "category": "food",
+    "prompt_subject": "a small paper cup with three scoops of ice cream (strawberry, vanilla, chocolate) and a small wafer",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "popcorn",
+    "name": "Popcorn",
+    "aliases": ["puffmais", "pop corn", "popcorn süß", "popcorn salzig", "popcorntüte"],
+    "category": "food",
+    "prompt_subject": "a striped paper popcorn bucket overflowing with popcorn, plain red and white stripes",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "zuckerwatte",
+    "name": "Zuckerwatte",
+    "aliases": ["cotton candy", "candy floss", "candyfloss", "zuckerwolle", "zuckerwattestab"],
+    "category": "food",
+    "prompt_subject": "a big fluffy pink cotton candy on a wooden stick",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "gebrannte-mandeln",
+    "name": "Gebrannte Mandeln",
+    "aliases": ["gebrannte mandeln", "mandeln", "candied almonds", "roasted almonds", "glazed almonds", "gebrannte nüsse", "mandeltüte"],
+    "category": "food",
+    "prompt_subject": "an open paper cone bag filled with caramelized sugar-coated roasted almonds",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "pfandbecher",
+    "name": "Pfandbecher",
+    "aliases": ["pfand", "becherpfand", "mehrwegbecher", "reusable cup", "deposit", "cup deposit", "becher pfand", "pfandrückgabe", "festivalbecher"],
+    "category": "drink",
+    "prompt_subject": "an empty plain reusable hard plastic festival cup, semi-matte light blue, no print",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "energy-drink",
+    "name": "Energy Drink",
+    "aliases": ["energydrink", "energy", "energie drink", "red bull", "monster", "energy dose", "energy can"],
+    "category": "drink",
+    "prompt_subject": "a plain unbranded slim aluminium beverage can in plain silver and blue, no text, no logo",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "raclette",
+    "name": "Raclette",
+    "aliases": ["raclette teller", "raclettekäse", "raclette kaese", "raclette cheese", "walliser raclette", "raclette mit kartoffeln"],
+    "category": "food",
+    "prompt_subject": "a plate of Swiss raclette: melted golden cheese draped over small boiled potatoes, with a few small pickled gherkins and silver pearl onions",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "st-galler-bratwurst",
+    "name": "St. Galler Bratwurst",
+    "aliases": ["kalbsbratwurst", "st. galler kalbsbratwurst", "st galler", "sankt galler bratwurst", "olma bratwurst", "bratwurst mit bürli", "veal sausage", "weisse bratwurst"],
+    "category": "food",
+    "prompt_subject": "a pale whitish grilled veal sausage (St. Gallen Kalbsbratwurst) with light grill marks, lying next to a small round crusty Swiss bread roll (Bürli)",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "cervelat",
+    "name": "Cervelat",
+    "aliases": ["cervela", "servela", "cervelas", "zervelat", "klöpfer", "chlöpfer", "grillcervelat", "cervelat vom grill", "swiss sausage"],
+    "category": "food",
+    "prompt_subject": "a single grilled Swiss cervelat sausage: short thick reddish-brown sausage, both ends cut crosswise and curled open from grilling",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "roesti",
+    "name": "Rösti",
+    "aliases": ["roesti", "rösti", "röschti", "berner rösti", "hash browns", "potato rösti", "kartoffelrösti"],
+    "category": "food",
+    "prompt_subject": "a golden crispy round Swiss rösti (grated potato pancake) on a plate",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "aelplermagronen",
+    "name": "Älplermagronen",
+    "aliases": ["aelplermagronen", "älplermakkaronen", "alpler magronen", "älpler maccaroni", "alpine macaroni", "älplermagrone", "magronen"],
+    "category": "food",
+    "prompt_subject": "a bowl of Swiss Älplermagronen: short macaroni pasta mixed with potato cubes and melted cheese, topped with crispy fried onions, a small dish of applesauce beside it",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "chaesschnitte",
+    "name": "Chässchnitte",
+    "aliases": ["käseschnitte", "kaeseschnitte", "chässchnitte", "chaesschnitte", "käseschnitten", "walliser käseschnitte", "cheese toast", "überbackene käseschnitte"],
+    "category": "food",
+    "prompt_subject": "a thick slice of bread topped with melted bubbling golden cheese, baked, on a small plate",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "kaesekrainer",
+    "name": "Käsekrainer",
+    "aliases": ["kaesekrainer", "käsekrainer", "eitrige", "käsewurst", "cheese sausage", "krainer mit käse", "kasekrainer"],
+    "category": "food",
+    "prompt_subject": "a grilled thick smoked pork sausage with small bits of melted cheese bursting out of its skin, with a dab of mustard",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "bosna",
+    "name": "Bosna",
+    "aliases": ["bosner", "bosna würstel", "bosna wurst", "bosna mit zwiebeln", "bratwurst im weißbrot"],
+    "category": "food",
+    "prompt_subject": "an Austrian Bosna: a long toasted white bread roll filled with a grilled bratwurst, chopped onions and a sprinkle of curry powder",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "langos",
+    "name": "Langos",
+    "aliases": ["lángos", "langosch", "lángos mit knoblauch", "langos mit käse", "hungarian fried bread", "fried flatbread"],
+    "category": "food",
+    "prompt_subject": "a Hungarian lángos: a large round golden deep-fried flatbread topped with sour cream and grated cheese",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "kaiserschmarrn",
+    "name": "Kaiserschmarrn",
+    "aliases": ["kaiserschmarren", "schmarrn", "kaiserschmarn", "schmarren", "shredded pancake", "emperor's mess"],
+    "category": "food",
+    "prompt_subject": "a plate of Austrian Kaiserschmarrn: torn fluffy caramelized pancake pieces dusted with powdered sugar, with a small bowl of plum compote",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "schnitzelsemmel",
+    "name": "Schnitzelsemmel",
+    "aliases": ["schnitzelbrötchen", "schnitzelweckerl", "schnitzelweck", "schnitzel semmel", "schnitzel sandwich", "schnitzelbrot"],
+    "category": "food",
+    "prompt_subject": "a crusty round Kaiser roll (Kaisersemmel) filled with a golden breaded fried schnitzel and lettuce",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "wiener-schnitzel",
+    "name": "Wiener Schnitzel",
+    "aliases": ["schnitzel", "wienerschnitzel", "schnitzel wiener art", "paniertes schnitzel", "breaded cutlet", "schnitzel mit zitrone", "kalbsschnitzel"],
+    "category": "food",
+    "prompt_subject": "a large golden breaded Wiener Schnitzel on a plate with a lemon wedge and a sprig of parsley",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "apfelstrudel",
+    "name": "Apfelstrudel",
+    "aliases": ["strudel", "apple strudel", "apfelstrudl", "strudl", "apfelstrudel mit vanillesoße", "topfenstrudel"],
+    "category": "food",
+    "prompt_subject": "a slice of Austrian apple strudel showing the apple and raisin filling, dusted with powdered sugar, on a small plate",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "germknoedel",
+    "name": "Germknödel",
+    "aliases": ["germknoedel", "germknödl", "hefeknödel", "dampfnudel", "yeast dumpling", "germknödel mit mohn"],
+    "category": "food",
+    "prompt_subject": "a large round fluffy white Austrian Germknödel (steamed yeast dumpling) in a bowl, drizzled with melted butter and sprinkled with dark blue-grey poppy seeds and powdered sugar, a dab of dark plum jam on top",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "hollerspritzer",
+    "name": "Hollerspritzer",
+    "aliases": ["holler", "holundersaft gespritzt", "hollersaft", "holunderblütensaft", "holunder schorle", "holunderschorle", "elderflower spritzer", "holler gspritzt"],
+    "category": "drink",
+    "prompt_subject": "a straight tumbler glass of elderflower spritzer: pale yellow fizzy drink with ice cubes, a lemon slice and a small white elderflower sprig",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "most",
+    "name": "Most",
+    "aliases": ["apfelmost", "birnenmost", "moscht", "cider", "cidre", "apfelwein", "most vom fass", "sauermost", "obstwein"],
+    "category": "drink",
+    "prompt_subject": "a ceramic jug next to a straight glass filled with clear golden apple cider (Most) without foam, no beer head",
+    "model": "gpt-image-2.6-sunburst"
+  },
+  {
+    "id": "frankfurter",
+    "name": "Frankfurter Würstel",
+    "aliases": ["frankfurter", "frankfurter würstchen", "wiener würstchen", "wiener würstel", "wienerli", "würstel mit senf", "sacherwürstel", "pair of sausages", "würstel"],
+    "category": "food",
+    "prompt_subject": "two long thin pale Viennese sausages (Frankfurter Würstel) on a small plate with a dab of mustard and a round crusty Kaiser roll",
+    "model": "gpt-image-2.6-sunburst"
   }
 ]
