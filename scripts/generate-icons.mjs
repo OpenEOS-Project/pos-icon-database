@@ -8,6 +8,13 @@ const ROOT = path.resolve(__dirname, '..');
 
 const PRODUCTS_PATH = path.join(ROOT, 'data', 'products.json');
 const PROMPT_PATH = path.join(ROOT, 'prompts', 'master-prompt.txt');
+const STYLE_REF_PROMPT_PATH = path.join(ROOT, 'prompts', 'style-reference.txt');
+
+// The original model. Icons without a `model` field in products.json were
+// made with it via images.generate and no reference images.
+const DEFAULT_MODEL = 'gpt-image-1';
+// Existing icons sent as style references to newer models (images.edit).
+const DEFAULT_STYLE_REFS = ['pils', 'pommes', 'crepes-nutella'];
 const ICONS_1024 = path.join(ROOT, 'icons', '1024');
 const ICONS_256 = path.join(ROOT, 'icons', '256');
 
@@ -18,12 +25,18 @@ Usage: node scripts/generate-icons.mjs [options]
 Options:
   --product <id>   Generate icon for a specific product only
   --force          Regenerate even if icon already exists
+  --model <name>   OpenAI image model. Default: the product's "model" field,
+                   then $OPENAI_IMAGE_MODEL, then gpt-image-1
+  --style-refs <ids>  Comma-separated icon ids sent as style references
+                   (default: pils,pommes,crepes-nutella). Only used for
+                   models other than gpt-image-1.
   --help           Show this help message
 
 Examples:
   node scripts/generate-icons.mjs                    # Generate all missing icons
   node scripts/generate-icons.mjs --product pommes   # Generate only pommes
   node scripts/generate-icons.mjs --force             # Regenerate all icons
+  node scripts/generate-icons.mjs --product kaffee --model gpt-image-2.6-sunburst
   `);
 }
 
@@ -32,6 +45,8 @@ async function main() {
     options: {
       product: { type: 'string' },
       force: { type: 'boolean', default: false },
+      model: { type: 'string' },
+      'style-refs': { type: 'string' },
       help: { type: 'boolean', default: false },
     },
   });
@@ -42,7 +57,7 @@ async function main() {
   }
 
   // Lazy-import openai and sharp so --help works without them installed
-  const { default: OpenAI } = await import('openai');
+  const { default: OpenAI, toFile } = await import('openai');
   const { default: sharp } = await import('sharp');
 
   const apiKey = process.env.OPENAI_API_KEY;
@@ -53,6 +68,9 @@ async function main() {
   }
 
   const openai = new OpenAI({ apiKey });
+  const styleRefs = values['style-refs']
+    ? values['style-refs'].split(',').map((id) => id.trim()).filter(Boolean)
+    : DEFAULT_STYLE_REFS;
 
   const products = JSON.parse(fs.readFileSync(PRODUCTS_PATH, 'utf-8'));
   const promptTemplate = fs.readFileSync(PROMPT_PATH, 'utf-8');
@@ -92,18 +110,44 @@ async function main() {
       prompt += `\n\n${product.prompt_extra}`;
     }
 
-    console.log(`[${completed + 1}/${total}] ${product.name} – generating...`);
+    const model = values.model ?? product.model ?? process.env.OPENAI_IMAGE_MODEL ?? DEFAULT_MODEL;
+
+    console.log(`[${completed + 1}/${total}] ${product.name} – generating (${model})...`);
 
     try {
-      const response = await openai.images.generate({
-        model: 'gpt-image-1',
-        prompt,
-        n: 1,
-        size: '1024x1024',
-        quality: 'medium',
-      });
+      let response;
+      if (model === DEFAULT_MODEL) {
+        response = await openai.images.generate({
+          model,
+          prompt,
+          n: 1,
+          size: '1024x1024',
+          quality: 'medium',
+        });
+      } else {
+        // Newer gpt-image models drift from the pack's look with the text
+        // prompt alone: pass existing icons as style references and ask for
+        // a real alpha channel (they otherwise paint a checkerboard).
+        prompt += `\n\n${fs.readFileSync(STYLE_REF_PROMPT_PATH, 'utf-8')}`;
+        const image = await Promise.all(
+          styleRefs.map((id) =>
+            toFile(fs.createReadStream(path.join(ICONS_1024, `${id}.png`)), `${id}.png`, {
+              type: 'image/png',
+            }),
+          ),
+        );
+        response = await openai.images.edit({
+          model,
+          image,
+          prompt,
+          n: 1,
+          size: '1024x1024',
+          quality: 'medium',
+          background: 'transparent',
+        });
+      }
 
-      // gpt-image-1 returns base64 data
+      // gpt-image models return base64 data
       const base64Data = response.data[0].b64_json;
       const imageBuffer = Buffer.from(base64Data, 'base64');
 
